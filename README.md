@@ -12,8 +12,8 @@ The workflow automated the organization of imagery references stored within AWS 
 Users needed a faster method to locate orthoimagery files associated with their county of interest. 
 
 Imagery datasets are being moved and stored in AWS cloud infrastructure and included in multiple formats such as:
- - Tiff
- - Sid
+ - TIFF
+ - MrSID
  - ECW
 
 ## My Responsibilities
